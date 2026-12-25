@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Korean Wear – WearCraft</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-head">
+    <h1>Korean Wear</h1>
+    <p>Select an outfit, then start designing.</p>
+  </div>
+  <section>
+    <div class="container">
+      <div class="grid" id="outfitGrid"></div>
+      <div class="action-row"><button class="btn" id="startBtn">Start Designing</button></div>
+    </div>
+  </section>
+
+  <script>
+    window.COLLECTION = {
+      name: 'Korean Wear',
+      items: [
+        { name: 'Korean Tops',   img: 'korean-tops.png', desc: 'Soft, trendy tops inspired by Seoul street style.' },
+        { name: 'Skirts',        img: 'skirts.png',      desc: 'Pleated and flowy skirts with a youthful look.' },
+        { name: 'A-line Dresses', img: 'aline.png',      desc: 'Flattering dresses with a cute, flared shape.' },
+        { name: 'Co-ord Sets',   img: 'coord.png',       desc: 'Matching sets that are effortless to style.' }
+      ]
+    };
+  </script>
+  <script src="js/common.js"></script>
+  <script src="js/collection.js"></script>
+</body>
+</html>

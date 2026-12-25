@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop – WearCraft</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-head">
+    <h1>Shop Ready-Made Outfits</h1>
+    <p>Love it as it is? Choose your size, add it to your bag and order directly.</p>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="filters">
+        <button class="filter-btn active" data-filter="All">All</button>
+        <button class="filter-btn" data-filter="Indian">Indian Wear</button>
+        <button class="filter-btn" data-filter="Western">Western Wear</button>
+        <button class="filter-btn" data-filter="Korean">Korean Wear</button>
+      </div>
+      <div class="grid" id="shopGrid"></div>
+      <p class="section-sub" style="margin-top:40px;">
+        Want to personalize one? Visit <a href="collections.html" style="color:var(--pink);text-decoration:underline;">Collections</a> to design your own.
+      </p>
+    </div>
+  </section>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/common.js"></script>
+  <script src="js/cards.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

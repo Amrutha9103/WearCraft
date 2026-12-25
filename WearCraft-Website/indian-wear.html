@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Indian Wear – WearCraft</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-head">
+    <h1>Indian Wear</h1>
+    <p>Select an outfit, then start designing.</p>
+  </div>
+  <section>
+    <div class="container">
+      <div class="grid" id="outfitGrid"></div>
+      <div class="action-row"><button class="btn" id="startBtn">Start Designing</button></div>
+    </div>
+  </section>
+
+  <script>
+    window.COLLECTION = {
+      name: 'Indian Wear',
+      items: [
+        { name: 'Anarkali', img: 'anarkali.png', desc: 'Flowing, flared silhouette with graceful elegance.' },
+        { name: 'Lehenga',  img: 'lehenga.png',  desc: 'Festive and bridal-ready skirt-and-blouse sets.' },
+        { name: 'Saree',    img: 'saree.png',    desc: 'Classic drape in endless colours and fabrics.' },
+        { name: 'Sharara',  img: 'sharara.png',  desc: 'Wide-leg flared pants with a royal look.' }
+      ]
+    };
+  </script>
+  <script src="js/common.js"></script>
+  <script src="js/collection.js"></script>
+</body>
+</html>

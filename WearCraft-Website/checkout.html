@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout – WearCraft</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-head">
+    <h1>Checkout</h1>
+    <p>Tell us where to send your outfits.</p>
+  </div>
+
+  <section style="padding-top:30px;">
+    <div class="container">
+      <div id="checkoutNote"><p class="empty-note">Loading your bag...</p></div>
+
+      <div class="bag-layout" id="checkoutBox" hidden>
+        <div class="form-box">
+          <h2 style="margin-bottom:18px;">Delivery Details</h2>
+          <div id="formMessage" class="form-message"></div>
+          <form id="checkoutForm" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" placeholder="Your name" maxlength="100" autocomplete="name">
+              <div class="field-error" id="nameError"></div>
+            </div>
+            <div class="form-group">
+              <label for="phone">Mobile Number</label>
+              <input type="text" id="phone" placeholder="10-digit number" maxlength="10" inputmode="numeric" autocomplete="tel-national">
+              <div class="field-error" id="phoneError"></div>
+            </div>
+            <div class="form-group">
+              <label for="address">Address</label>
+              <input type="text" id="address" placeholder="House number, street, area" maxlength="255" autocomplete="street-address">
+              <div class="field-error" id="addressError"></div>
+            </div>
+            <div class="form-group">
+              <label for="city">City</label>
+              <input type="text" id="city" placeholder="Your city" maxlength="100" autocomplete="address-level2">
+              <div class="field-error" id="cityError"></div>
+            </div>
+            <div class="form-group">
+              <label for="pincode">Pincode</label>
+              <input type="text" id="pincode" placeholder="6-digit pincode" maxlength="6" inputmode="numeric" autocomplete="postal-code">
+              <div class="field-error" id="pincodeError"></div>
+            </div>
+            <div class="form-group">
+              <label>Payment Method</label>
+              <label class="pay-option"><input type="radio" name="paymentMethod" value="COD" checked>Cash on Delivery</label>
+              <label class="pay-option"><input type="radio" name="paymentMethod" value="DEMO_UPI">UPI (demo)</label>
+              <label class="pay-option"><input type="radio" name="paymentMethod" value="DEMO_CARD">Card (demo)</label>
+              <div class="field-error" id="paymentMethodError"></div>
+              <p class="pay-note">This is a demo website. No real payment is taken.</p>
+            </div>
+            <button type="submit" class="btn">Place Order</button>
+          </form>
+        </div>
+
+        <div class="form-box">
+          <h2 style="margin-bottom:12px;">Order Summary</h2>
+          <div id="summary"></div>
+          <a href="cart.html" class="auth-switch" style="display:block;"><u>Change your bag</u></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/common.js"></script>
+  <script src="js/delivery.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>

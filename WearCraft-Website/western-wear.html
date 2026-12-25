@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Western Wear – WearCraft</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-head">
+    <h1>Western Wear</h1>
+    <p>Select an outfit, then start designing.</p>
+  </div>
+  <section>
+    <div class="container">
+      <div class="grid" id="outfitGrid"></div>
+      <div class="action-row"><button class="btn" id="startBtn">Start Designing</button></div>
+    </div>
+  </section>
+
+  <script>
+    window.COLLECTION = {
+      name: 'Western Wear',
+      items: [
+        { name: 'T-Shirts', img: 'tshirts.png', desc: 'Comfortable everyday tees you can make your own.' },
+        { name: 'Jeans',    img: 'jeans.png',   desc: 'Classic denim in your favourite fit and wash.' },
+        { name: 'Bodycon',  img: 'bodycon.png', desc: 'Figure-hugging dresses for evenings out.' },
+        { name: 'Tops',     img: 'tops.png',    desc: 'Stylish tops for every occasion.' }
+      ]
+    };
+  </script>
+  <script src="js/common.js"></script>
+  <script src="js/collection.js"></script>
+</body>
+</html>

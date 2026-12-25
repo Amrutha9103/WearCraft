@@ -1,0 +1,9 @@
+# Private: the MySQL password and the key that signs the logins
+application*.properties
+*.key
+
+target/
+bin/
+.classpath
+.project
+.settings/

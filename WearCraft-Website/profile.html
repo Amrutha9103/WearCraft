@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile – WearCraft</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-head">
+    <h1>My Profile</h1>
+  </div>
+
+  <section style="padding-top:20px;">
+    <div class="container" id="profileBox">
+
+      <div class="form-box profile-box">
+        <h2 style="margin-bottom:12px;">Account Details</h2>
+        <div class="profile-row"><span>Name</span><strong id="profileName"></strong></div>
+        <div class="profile-row"><span>Email</span><strong id="profileEmail"></strong></div>
+        <div class="profile-row"><span>Member since</span><strong id="profileJoined"></strong></div>
+        <div style="margin-top:20px;"><button class="btn btn-outline" id="logoutBtn">Log Out</button></div>
+      </div>
+
+      <div class="form-box profile-box">
+        <h2 style="margin-bottom:12px;">My Sizes</h2>
+        <div id="sizesList"></div>
+      </div>
+
+      <div class="form-box profile-box" id="savedDesigns">
+        <h2 style="margin-bottom:12px;">Saved Designs</h2>
+        <div id="designsList"></div>
+      </div>
+
+      <div class="form-box profile-box">
+        <h2 style="margin-bottom:12px;">My Previous Orders</h2>
+        <div id="ordersList"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="js/common.js"></script>
+  <script src="js/sizes.js"></script>
+  <script src="js/designs.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

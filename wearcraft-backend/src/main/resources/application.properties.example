@@ -1,0 +1,12 @@
+server.port=8080
+
+# Copy this file, name the copy application.properties, and put your own MySQL password in the copy.
+# The copy stays on your computer: .gitignore keeps it out of GitHub.
+spring.datasource.url=jdbc:mysql://localhost:3306/wearcraft_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+spring.datasource.username=root
+spring.datasource.password=YOUR_PASSWORD
+
+# validate = Hibernate only checks the tables. It never creates, changes or deletes them.
+spring.jpa.hibernate.ddl-auto=validate
+spring.jpa.open-in-view=false
+spring.jpa.show-sql=true

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Sizes – WearCraft</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-head">
+    <h1>Your Sizes</h1>
+    <p id="sizesIntro">Fill these in once. We save them to your account and use them for every design.</p>
+  </div>
+
+  <section style="padding-top:30px;">
+    <div class="container" id="sizesBox">
+      <div class="form-box auth-box" id="sizesCard" hidden>
+        <div id="formMessage" class="form-message"></div>
+        <form id="sizesForm" novalidate>
+          <div class="form-group">
+            <label for="bust">Bust (inches)</label>
+            <input type="text" inputmode="decimal" id="bust" placeholder="Example: 32" autocomplete="off">
+            <p class="size-hint">Measure around the fullest part of your bust.</p>
+            <div class="field-error" id="bustError"></div>
+          </div>
+          <div class="form-group">
+            <label for="waist">Waist (inches)</label>
+            <input type="text" inputmode="decimal" id="waist" placeholder="Example: 26" autocomplete="off">
+            <p class="size-hint">Measure around the narrowest part of your waist.</p>
+            <div class="field-error" id="waistError"></div>
+          </div>
+          <div class="form-group">
+            <label for="hips">Hips (inches)</label>
+            <input type="text" inputmode="decimal" id="hips" placeholder="Example: 34" autocomplete="off">
+            <p class="size-hint">Measure around the widest part of your hips.</p>
+            <div class="field-error" id="hipsError"></div>
+          </div>
+          <div class="form-group">
+            <label for="height">Height</label>
+            <select id="height"><option value="">Choose your height</option></select>
+            <div class="field-error" id="heightError"></div>
+          </div>
+          <button type="submit" class="btn">Save and Continue</button>
+        </form>
+        <p class="auth-switch" id="cancelRow" hidden><a id="cancelLink" href="customize.html">Go back without changing</a></p>
+      </div>
+      <div id="sizesStatus"><p class="empty-note">Loading...</p></div>
+    </div>
+  </section>
+
+  <script src="js/common.js"></script>
+  <script src="js/sizes.js"></script>
+  <script src="js/measurements.js"></script>
+</body>
+</html>

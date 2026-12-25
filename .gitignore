@@ -1,0 +1,28 @@
+# Only the website, the backend and these few files go to GitHub. Everything else in this folder stays on the computer.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/WearCraft-Website/
+!/wearcraft-backend/
+
+# Private: the MySQL password and the key that signs the logins
+application*.properties
+*.key
+
+# Made again by Maven and Eclipse on every computer
+target/
+bin/
+*.class
+.classpath
+.project
+.settings/
+.metadata/
+
+# Leftovers
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+/WearCraft-Website/test.html
+/wearcraft-backend/src/main/resources/static/
